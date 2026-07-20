@@ -1,0 +1,5 @@
+Tour Volcán Osorno;Aventura;45000.0
+Tour Chiloe;Gastronomico;40000.0
+Tour Volcan Osorno;er;33.0
+Tour Volcan Osorno ;f;499.0
+Termas Conaripe;Termal;50000.0
