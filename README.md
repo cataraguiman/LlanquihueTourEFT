@@ -11,7 +11,7 @@
 
 ## 📘 Descripción general del sistema
 
-Este proyecto corresponde a la evaluación final transversal de la asignatura Desarrollo Orientado a Objetos I. 
+Este proyecto corresponde a la evaluación final transversal de la asignatura Desarrollo Orientado a Objetos I. El proyecto se construye a partir de los requerimientos levantados por la Agencia de Turismo "Llanquihue Tour", planteando problemáticas vinculadas a la necesidad de disponer de un sistema estructurado para gestionar sus operaciones. Problemáticas como información duplicada y desorganizada, gestión manual de reservas, ausencia de categorización de personas, falta de trazabilidad y la poca reutilización de estructuras son las bases sobre las cuales se construyó el proyecto. Para ello, el proyecto se desarrolló una aplicación en Java orientada a objetos que permite a la agencia administrar sus turistas, guías turísticos, proveedores turísticos, paquetes y reservas, aplicando principios de encapsulamiento, herencia (o jerarquía de clases), persistencia de datos (archivos de texto), con el propósito de ofrecer una solución organizada, modular, reutilizable y escalable en el futuro. 
 ---
 
 ## 🧱 Estructura general del proyecto
@@ -60,7 +60,7 @@ Este proyecto corresponde a la evaluación final transversal de la asignatura De
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/cataraguiman/AgenciaLlanquihueTour.git
+git clone https://github.com/cataraguiman/LlanquihueTourEFT.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -72,11 +72,11 @@ git clone https://github.com/cataraguiman/AgenciaLlanquihueTour.git
 
 ---
 
-**Repositorio GitHub:** https://github.com/cataraguiman/AgenciaLlanquihueTour.git
-**Fecha de entrega:** 08/06/2025
+**Repositorio GitHub:**https://github.com/cataraguiman/LlanquihueTourEFT
+**Fecha de entrega:** 19/07/2026.
 
 ---
 
-© Duoc UC | Escuela de Informática y Telecomunicaciones | Evaluación Sumativa 1 Agencia Llanquihue Tour.
+© Duoc UC | Escuela de Informática y Telecomunicaciones | Evaluación Final Transversal: Programación Orientada a Objetos.
 
 
